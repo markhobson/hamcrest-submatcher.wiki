@@ -8,5 +8,4 @@
 * Check for unfinished `then()` invocations
 * Add tests for multiple sub-properties
 * Add tests for nested sub-properties
-* Centralise `invokedMethod` static
-* Make `invokedMethod` thread local
+* Make `SpyHolder` thread local
