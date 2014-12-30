@@ -9,3 +9,4 @@
 * Add tests for multiple sub-properties
 * Add tests for nested sub-properties
 * Make `SpyHolder` thread local
+* Support `that().*` method arguments
