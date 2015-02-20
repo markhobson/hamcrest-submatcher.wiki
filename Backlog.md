@@ -6,5 +6,6 @@
 * Add tests for nested sub-properties
 * Make `SpyHolder` thread local
 * Add tests for matches/mismatch when invocation throws exceptions other than `InvocationTargetException`
+* Make `Submatcher` extend `FeatureMatcher`
 * Cache actual value in `Submatcher` for non-idempotent method invocations (introduce a `CachingFeatureMatcher`)
 * Document invoking methods with arguments
