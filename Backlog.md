@@ -1,3 +1,4 @@
+* Add tests for supertype matchers
 * Add tests for final sub-property types
 * Check for `that()` being invoked twice before a `such()`
 * Check for multiple `that().*` methods being invoked
