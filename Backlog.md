@@ -9,4 +9,5 @@
 * Add tests for matches/mismatch when invocation throws exceptions other than `InvocationTargetException`
 * Make `Submatcher` extend `FeatureMatcher`
 * Cache actual value in `Submatcher` for non-idempotent method invocations (introduce a `CachingFeatureMatcher`)
+* Rename `Submatcher` -- it itself takes a submatcher!
 * Document invoking methods with arguments
