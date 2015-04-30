@@ -1,6 +1,6 @@
 * Make `HasValueMatcher` extend `FeatureMatcher`
-** Make `MethodInvocation` generic
-** Handle invocation exceptions in `featureValueOf`
+  * Make `MethodInvocation` generic
+  * Handle invocation exceptions in `featureValueOf`
 * Add tests for supertype matchers
 * Add tests for final method value types
 * Check for `that()` being invoked twice before a `such()`
